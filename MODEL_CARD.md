@@ -35,7 +35,7 @@ Architecture definitions are in `src/pruscope/` and `configs/models/`. The under
 
 The project used source-group-disjoint plum imagery spanning three cross-sectional visual cohorts. A carefully reviewed 240-image reference contained 5,151 fruit. Public external evidence included an external plum archive and the official CitDet test partition. CitDet was not used for training or parameter selection in the reported zero-tuning experiment.
 
-Images, bounding-box annotations, and per-image predictions are not included in this private-lightweight repository. See `DATA_CARD.md`.
+The repository excludes orchard photographs, bounding-box annotations, and per-image predictions. See the [data card](DATA_CARD.md).
 
 ## Frozen evaluation summary
 
@@ -72,8 +72,8 @@ The system may systematically undercount dense or occluded canopies. Using uncal
 
 ## Reproducibility and weights
 
-The repository includes source, configurations, aggregate evidence, protocol locks, figure scripts, and checksums. It does not include weights. Weight publication is blocked pending licensing and rightsholder approval. Therefore this candidate supports code/evidence review but not a complete third-party model-inference reproduction.
+The public repository includes source code, configurations, aggregate results, protocol locks, and checksums. Reproducing inference requires checkpoints that are not distributed here. Weight redistribution requires licensing and rightsholder approval.
 
 ## Citation and license
 
-See `CITATION.cff`. No public license is granted by this candidate; see `LICENSE` and `RELEASE_READINESS.md`.
+See [CITATION.cff](CITATION.cff). No public reuse license has been granted; see [LICENSE](LICENSE) and [distribution status](RELEASE_READINESS.md).

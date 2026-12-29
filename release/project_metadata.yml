@@ -8,7 +8,7 @@ project_type: model_research_pipeline
 public_version: 1.0.0-rc.1
 internal_snapshot: null
 release_date: "2026-08-14"
-status: private_reviewer_candidate
+status: public_research_repository
 repository: "https://github.com/707728642li/PruScope"
 documentation: "https://github.com/707728642li/PruScope/tree/main/docs"
 issue_tracker: "https://github.com/707728642li/PruScope/issues"
@@ -32,17 +32,17 @@ license:
   documentation: null
   model_weights: null
   internal_data: null
-  status: "pending author/rightsholder approval; private all-rights-reserved notice applies"
+  status: "all rights reserved; no public reuse license granted"
 platforms:
   production: []
   tested:
     - Windows 11
 languages:
   - Python
-minimum_runtime: "Python 3.10 for reviewer audit; full model stack is separately documented"
+minimum_runtime: "Python 3.10 for repository checks; full model stack is separately documented"
 hardware:
   training: "local NVIDIA RTX 3090 GPUs"
-  reviewer_audit: "CPU only"
+  repository_checks: "CPU only"
 concept_doi: null
 version_doi: null
 paper_doi: null

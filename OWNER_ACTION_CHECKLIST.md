@@ -8,5 +8,5 @@ The following items require an author/rightsholder decision and cannot be comple
 - [ ] Approve a model-weight distribution route and verify base-model license compatibility.
 - [ ] Approve internal image/annotation access terms and institutional privacy review.
 - [ ] Reconfirm the exact licenses and versions of all external datasets.
-- [ ] Decide whether reviewer access remains private, uses an anonymous snapshot, or becomes public at submission.
+- [x] Document which materials are publicly visible and which assets remain excluded.
 - [ ] After all P0 gates pass, authorize the stable tag, GitHub Release, archival DOI, and manuscript availability update.

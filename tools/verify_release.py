@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail-closed integrity and privacy checks for the PruScope reviewer repository."""
+"""Fail-closed integrity and privacy checks for the PruScope repository."""
 
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ REQUIRED = (
     "RELEASE_READINESS.md",
     "OWNER_ACTION_CHECKLIST.md",
     "docs/INSTALLATION.md",
+    "docs/EVIDENCE_GUIDE.md",
     "docs/TUTORIAL.md",
     "docs/USER_GUIDE.md",
     "docs/CLI_OR_API_REFERENCE.md",
@@ -129,13 +130,15 @@ def verify_metadata(errors: list[str]) -> None:
 
     if scalar(metadata_text, "project_name") != "PruScope":
         errors.append("project_metadata project_name must be PruScope")
+    if scalar(metadata_text, "status") != "public_research_repository":
+        errors.append("project_metadata status must describe the public research repository")
     if scalar(metadata_text, "public_version") != scalar(citation_text, "version"):
         errors.append("project_metadata and CITATION.cff versions differ")
     expected_url = scalar(metadata_text, "repository")
     if scalar(citation_text, "repository-code") != expected_url:
         errors.append("project_metadata and CITATION.cff repository URLs differ")
     if scalar(metadata_text, "release_tag") not in {None, "null", "~"}:
-        errors.append("release_tag must remain null for the private reviewer candidate")
+        errors.append("release_tag must remain null until a version is tagged")
     if scalar(metadata_text, "code_spdx") not in {None, "null", "~"}:
         errors.append("code_spdx must remain null until author/rightsholder approval")
 
@@ -206,11 +209,11 @@ def main() -> int:
         verify_files(errors)
         verify_checksums(errors)
     if errors:
-        print("FAIL: PruScope reviewer repository verification")
+        print("FAIL: PruScope repository verification")
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"PASS: verified {len(iter_files())} files in PruScope reviewer repository")
+    print(f"PASS: verified {len(iter_files())} files in the PruScope repository")
     return 0
 
 

@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is a frozen private reviewer candidate. Corrections that improve reproducibility, documentation, tests, or security are welcome through an issue before a pull request is opened.
+For corrections to the documentation, tests, or reproducibility workflow, open an issue before submitting a pull request. Report security concerns through the [security policy](SECURITY.md).
 
 1. Do not upload orchard images, annotations, checkpoints, raw predictions, credentials, or local paths.
 2. Create a focused branch and keep unrelated changes separate.

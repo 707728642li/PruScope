@@ -1,4 +1,4 @@
-# Reviewer guide
+# Guide to the PruScope evidence
 
 ## Start here
 
@@ -17,12 +17,12 @@
 - Is DART labelled as post-review known-domain evidence?
 - Are no-detection cases retained in strict detector-to-stage performance?
 - Do count and stage claims avoid implying physiological maturity, longitudinal tracking, or total yield?
-- Are the public-release blockers consistent with the absent weights and data?
+- Which results require weights or data that are not included in this repository?
 
 ## Package limitations
 
-This repository supports source-code and aggregate-evidence review. Manuscript files and publication figures are maintained separately. It does not permit end-to-end inference reproduction because weights and a redistributable image fixture are not approved. Request confidential artifacts through the journal or corresponding author rather than posting restricted material in an issue.
+The source code and aggregate results are public. Manuscript files and publication figures are maintained separately. End-to-end inference requires weights and images that are not distributed here. Direct requests for restricted materials to the corresponding author. Do not post them in public issues.
 
-## Reporting review findings
+## Reporting issues
 
 Reference the commit hash, file, line or table, affected claim, severity, and a reproducible explanation. Do not include local paths, credentials, internal image identifiers, or annotation coordinates in public issues.

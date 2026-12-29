@@ -1,1 +1,1 @@
-# Intentionally empty: the reviewer audit uses only the Python standard library.
+# Intentionally empty: the repository checks use only the Python standard library.

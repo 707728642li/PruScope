@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  reviewer-audit:
+  repository-audit:
     strategy:
       fail-fast: false
       matrix:
@@ -32,7 +32,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Compile source
-        run: python -m compileall -q src tools tests paper/scripts
+        run: python -m compileall -q src tools tests
 
       - name: Verify synthetic metric audit
         run: >-

@@ -1,11 +1,12 @@
 # Changelog
 
-All notable repository changes are documented here. This project follows Semantic Versioning for reviewer candidates and future releases.
+PruScope follows Semantic Versioning.
 
 ## [Unreleased]
 
 ### Changed
 
+- Clarified the scope of the public repository and made the quick-start metric check read-only.
 - Promoted the reviewed PruScope model workflow to the repository homepage.
 - Removed the manuscript, publication figures, and figure-generation scripts from the software repository; these assets are maintained separately.
 
@@ -13,7 +14,7 @@ All notable repository changes are documented here. This project follows Semanti
 
 ### Added
 
-- Private reviewer repository for the PruScope manuscript.
+- Initial PruScope research repository.
 - Frozen manuscript source, review PDF, final main/supplementary figures, and figure scripts.
 - Core detector, global-local, ordinal-stage, and DART source code and configurations.
 - Aggregate result tables, protocol locks, evidence map, model card, and data card.

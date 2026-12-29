@@ -9,10 +9,10 @@ The PruScope evidence base supports fruit localization, visible counting, appare
 | Component | Role | Public files included here | Availability/terms |
 |---|---|---:|---|
 | Internal plum imagery | training, validation, protected testing, human audit | No | available from the manuscript correspondent only if institutional review permits |
-| Internal bounding boxes | localization reference | No | not redistributed in this candidate |
+| Internal bounding boxes | localization reference | No | not distributed in this repository |
 | External plum archive | external localization evidence | No | original Figshare source; reported CC BY 4.0 |
 | CitDet official test partition | zero-tuning external localization evidence | No | original source; reported CC BY-NC-SA 4.0 |
-| Synthetic metric fixture | CI and reviewer audit example | Yes | original synthetic tabular data in this repository; covered by the repository's current no-license notice |
+| Synthetic metric fixture | CI and metric verification | Yes | original synthetic tabular data covered by the repository's [rights notice](LICENSE) |
 | Aggregate metrics and protocol locks | manuscript audit | Yes | no raw image pixels or bounding-box coordinates |
 
 ## Cohorts and labels
@@ -32,7 +32,7 @@ Human reviewers completed full-image fruit-box correction, including faint, defo
 - CitDet official test data contributed no training examples or parameter choices in the zero-tuning experiment.
 - DART development domains were already known and are labelled post-review descriptive evidence rather than fresh confirmation.
 
-The public-lightweight repository provides aggregate split/evidence locks but withholds filenames and annotation coordinates to avoid disclosing restricted data.
+The public repository provides aggregate results and protocol locks but withholds internal filenames and annotation coordinates to protect restricted data.
 
 ## Known biases
 

@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the current private reviewer candidate is maintained. No stable public release exists yet.
+Only the current `main` branch is maintained. Include the affected commit when reporting an issue.
 
 ## Reporting a vulnerability
 

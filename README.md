@@ -2,7 +2,7 @@
 
 PruScope is a leakage-controlled research pipeline for detecting, counting, and assigning ordered visual-development stages to plum fruit from microfruit to visual maturity.
 
-> **Repository status:** private reviewer candidate `1.0.0-rc.1`. The repository is not a public software or model release. Model weights, internal orchard images, internal annotations, and per-image predictions are intentionally excluded while redistribution and licensing are resolved.
+This public repository contains the [source code](src/), [model configurations](configs/models/), and [aggregate results](evidence/metrics/). Model weights and internal orchard data are not included.
 
 <p align="center">
   <img src="docs/assets/pruscope_model_workflow.png" alt="PruScope experimental safeguards, unified scale-stage architecture, and optional high-recall DART route" width="100%">
@@ -52,19 +52,17 @@ flowchart LR
     H --> I["Cross-sectional developmental index"]
 ```
 
-## Five-minute reviewer check
+## Quick start: verify the metrics
 
-The included example is synthetic and tests the metric-audit path; it does not claim model inference without the withheld weights. It uses only the Python standard library.
+Run these commands from the repository root with Python 3.10 or later. The example checks detection and counting metrics on synthetic data without a GPU or model weights.
 
 ```bash
-python tools/audit_metrics.py \
-  --input examples/synthetic_metric_audit/predictions.csv \
-  --output reviewer_check.json
+python tools/audit_metrics.py --input examples/synthetic_metric_audit/predictions.csv --check examples/synthetic_metric_audit/expected_summary.json
 python tools/verify_release.py
 python -m unittest discover -s tests -v
 ```
 
-Expected output: `reviewer_check.json` matches `examples/synthetic_metric_audit/expected_summary.json`, release verification prints `PASS`, and the test suite exits with code 0.
+The metric and integrity checks each print `PASS`. The test suite ends with `OK`. See the [tutorial](docs/TUTORIAL.md) for the input fields and calculations.
 
 ## Repository map
 
@@ -75,13 +73,13 @@ Expected output: `reviewer_check.json` matches `examples/synthetic_metric_audit/
 | `configs/models/` | detector architecture configurations |
 | `docs/assets/` | repository-homepage architecture and workflow artwork |
 | `evidence/metrics/` | aggregate frozen results and protocol locks; no raw images or annotation coordinates |
-| `docs/` | installation, reproduction, reviewer, model, data, and limitation notes |
-| `examples/` | redistributable synthetic audit fixture |
+| `docs/` | installation, reproducibility, evidence, and limitations |
+| `examples/` | synthetic data and expected metric values |
 | `release/` | single source of release metadata, manifest, and SHA-256 checksums |
 
 ## Installation and full analysis
 
-The public-lightweight reviewer check needs only Python 3.10+ and the standard library; `requirements-ci.txt` is intentionally empty. Re-running model training or inference additionally requires PyTorch, Ultralytics, CUDA for GPU execution, the frozen data partitions, and matching checkpoints. See [docs/INSTALLATION.md](docs/INSTALLATION.md), [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md), and [MODEL_CARD.md](MODEL_CARD.md).
+The checks above use only the Python standard library. Reproducing the model experiments requires PyTorch, Ultralytics, CUDA for GPU execution, the original data partitions, and matching checkpoints. See the [installation instructions](docs/INSTALLATION.md), [reproducibility guide](docs/REPRODUCIBILITY.md), and [model card](MODEL_CARD.md).
 
 ## Data, weights, and privacy boundary
 
@@ -96,12 +94,8 @@ This repository does **not** contain:
 
 External plum data and CitDet remain available from their original sources and under their original terms. See [DATA_CARD.md](DATA_CARD.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## Review status and limitations
-
-The code, aggregate evidence, architecture overview, metadata checks, and synthetic audit have been assembled for private review. Manuscript files and publication figures are maintained outside this software repository. A public release remains blocked until the author/rightsholder confirms code, documentation, weight, and internal-data licensing. No GitHub Release, tag, package-index publication, model-hub deposit, or DOI is claimed. The complete gate is in [RELEASE_READINESS.md](RELEASE_READINESS.md).
-
 ## Citation, support, and license
 
 Citation metadata are in [CITATION.cff](CITATION.cff). Questions may be filed through GitHub Issues or sent to the public work contacts in [SUPPORT.md](SUPPORT.md).
 
-No public reuse license has yet been granted. This private reviewer candidate is all rights reserved pending a documented licensing decision; see [LICENSE](LICENSE).
+All rights reserved. Public access does not grant a reuse license. See [LICENSE](LICENSE) and [distribution status](RELEASE_READINESS.md).

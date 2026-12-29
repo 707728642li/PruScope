@@ -10,7 +10,7 @@ Internal redistribution and privacy conditions are not finalized. External datas
 
 ## Can I run the tests without a GPU?
 
-Yes. The reviewer audit and synthetic example are CPU-only. Neural inference/training is outside this lightweight test path.
+Yes. The repository checks and synthetic example run on a CPU. They do not train a model or run inference.
 
 ## Which model is the final model?
 
@@ -26,4 +26,4 @@ Small objects may be found at a permissive overlap threshold while box coordinat
 
 ## An integrity check failed. What should I do?
 
-Confirm you are on the recorded commit and did not edit tracked artifacts. Candidate updates require regenerating the manifest and checksums, rerunning tests, and committing the change as a reviewed version update.
+Confirm you are on the recorded commit and check for modified or extra files. For an intentional repository update, regenerate the manifest and checksums, rerun the tests, and commit the changes together.

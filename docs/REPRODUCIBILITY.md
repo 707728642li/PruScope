@@ -22,11 +22,11 @@ Do not promote a post-review known-domain analysis to independent confirmation.
 
 ## Re-running aggregate audits
 
-Use the synthetic tutorial to verify the repository's calculation/checking layer. Aggregate frozen results can be inspected in `evidence/metrics/`; main-figure source tables are copied alongside the scripts where available.
+Use the [synthetic tutorial](TUTORIAL.md) to verify the metric calculations. Inspect the frozen aggregate results in [evidence/metrics/](../evidence/metrics/) and use the [evidence guide](EVIDENCE_GUIDE.md) to check their interpretation.
 
 ## Re-running training and inference
 
-A complete neural-model reproduction requires assets not distributed in this candidate:
+A complete neural-model reproduction requires assets not distributed in this repository:
 
 - approved internal split manifests and images;
 - source annotations;

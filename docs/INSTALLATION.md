@@ -1,16 +1,15 @@
 # Installation
 
-## Reviewer audit path
+## Repository and metric checks
 
 The lightweight integrity and metric audit supports Python 3.10 or later on Windows, Linux, and macOS.
 
 ```bash
 git clone https://github.com/707728642li/PruScope.git
 cd PruScope
-python -m venv .venv
 ```
 
-Activate the environment using your platform's standard command, then run:
+No packages are required for these checks. If you use a virtual environment, keep it outside the repository so its files do not affect the integrity check. From the repository root, run:
 
 ```bash
 python tools/verify_release.py
@@ -27,11 +26,11 @@ The exact historical environment evidence is intentionally not represented as a 
 
 ## Offline and proxy environments
 
-The reviewer audit uses only the Python standard library, so it is suitable for offline review. Model weights and datasets are never downloaded implicitly by the repository audit tools.
+The checks use only the Python standard library and work offline. They do not download model weights or datasets.
 
 ## Troubleshooting
 
-- **CUDA unavailable** — the reviewer audit still works; model scripts require a matching GPU stack.
+- **CUDA unavailable** — the repository checks still work; model scripts require a matching GPU stack.
 - **Dataset path error** — dataset YAMLs are templates containing relative placeholders; obtain approved data and update a local, untracked config.
-- **Checkpoint missing** — weights are not distributed in this candidate.
-- **Integrity mismatch** — restore the exact commit or regenerate manifests only as part of a reviewed candidate update.
+- **Checkpoint missing** — the repository does not include model weights.
+- **Integrity mismatch** — check for extra files or changes against the recorded commit. Regenerate manifests only for a deliberate repository update.

@@ -45,4 +45,4 @@ Training scripts produce framework checkpoints, logs, and validation summaries. 
 
 ## Versioning and migration
 
-The current candidate is `1.0.0-rc.1`. No backward-compatibility promise applies before the stable release. Future stable breaking changes will require a major version; metric-definition or default changes will be documented in `CHANGELOG.md` and the evidence map.
+The recorded software version is `1.0.0-rc.1`. No backward-compatibility promise applies before the stable release. Future stable breaking changes will require a major version; metric-definition or default changes will be documented in `CHANGELOG.md` and the evidence map.

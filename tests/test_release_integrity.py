@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -61,6 +62,18 @@ class MetricAuditTests(unittest.TestCase):
 
 
 class MetadataTests(unittest.TestCase):
+    def test_public_repository_description(self):
+        # Catch old visibility labels in prose as well as machine-readable status fields.
+        outdated = re.compile(
+            r"private[\s_-]+(?:github[\s_-]+)?review(?:er)?(?=[\s_-]|$)"
+            r"|reviewer[\s_-]+candidate\b|private[\s_-]+lightweight[\s_-]+repository",
+            re.IGNORECASE,
+        )
+        for name in ("LICENSE", "CITATION.cff", "release/project_metadata.yml", "**/*.md"):
+            for path in ROOT.glob(name):
+                with self.subTest(file=path.relative_to(ROOT)):
+                    self.assertNotRegex(path.read_text(encoding="utf-8"), outdated)
+
     def test_metadata_and_citation_version_align(self):
         metadata = (ROOT / "release/project_metadata.yml").read_text(encoding="utf-8")
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")

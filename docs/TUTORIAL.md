@@ -1,18 +1,16 @@
 # Five-minute synthetic metric audit
 
-This tutorial verifies the public reviewer path without orchard images or model weights. The fixture is synthetic and tests whether per-image precision, recall, F1, count error, and summary aggregation are computed as documented.
+This tutorial checks the detection and counting metrics without orchard images or model weights. The synthetic data cover per-image precision, recall, F1, count error, and summary aggregation.
 
 ## 1. Run the audit
 
 From the repository root:
 
 ```bash
-python tools/audit_metrics.py \
-  --input examples/synthetic_metric_audit/predictions.csv \
-  --output reviewer_check.json
+python tools/audit_metrics.py --input examples/synthetic_metric_audit/predictions.csv
 ```
 
-PowerShell users may place the command on one line.
+The command prints JSON to the terminal without adding files to the repository.
 
 ## 2. Inspect inputs
 
@@ -31,9 +29,7 @@ The tool rejects negative counts and inconsistent rows where `true_positive + fa
 The JSON output reports per-image precision, recall, F1, predicted count, count error, and macro/aggregate summaries. Compare it with:
 
 ```bash
-python tools/audit_metrics.py \
-  --input examples/synthetic_metric_audit/predictions.csv \
-  --check examples/synthetic_metric_audit/expected_summary.json
+python tools/audit_metrics.py --input examples/synthetic_metric_audit/predictions.csv --check examples/synthetic_metric_audit/expected_summary.json
 ```
 
 A match prints `PASS` and exits with code 0. A mismatch exits nonzero and lists the differing path.
@@ -49,4 +45,4 @@ These checks validate required files, metadata consistency, checksums, the priva
 
 ## Interpretation
 
-Passing this tutorial proves only that the reviewer audit and frozen repository manifest are internally consistent. It does not reproduce neural-network inference because approved model weights and a redistributable image fixture are not yet available.
+Passing these checks confirms that the synthetic metrics match their expected values and that the files match the repository manifest. It does not reproduce neural-network inference, which requires model weights and input images.

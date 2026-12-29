@@ -1,8 +1,8 @@
 # Versioning and deprecation policy
 
-PruScope uses Semantic Versioning for repository candidates and releases.
+PruScope uses Semantic Versioning.
 
-- `1.0.0-rc.N` identifies private/public release candidates before rights and reproduction gates pass.
+- `1.0.0-rc.N` denotes a prerelease version. It does not indicate repository visibility or grant a reuse license.
 - `1.0.0` will be the first stable release only after weights/data availability, licensing, clean inference, and metadata are finalized.
 - Patch versions correct compatible code or documentation without changing frozen metric definitions.
 - Minor versions add backward-compatible functionality or new evidence.
