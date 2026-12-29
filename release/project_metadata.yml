@@ -12,21 +12,9 @@ status: public_research_repository
 repository: "https://github.com/707728642li/PruScope"
 documentation: "https://github.com/707728642li/PruScope/tree/main/docs"
 issue_tracker: "https://github.com/707728642li/PruScope/issues"
-maintainers:
-  - name: Taishan Li
-    affiliation: Chinese Academy of Forestry
-    email: litaishan@caf.ac.cn
-    github: 707728642li
-    orcid: null
 associated_manuscript:
   title: "PruScope: Leakage-Controlled Detection, Counting, and Ordinal Stage Phenotyping of Plum from Microfruit to Visual Maturity"
   target_journal: Plant Phenomics
-  authors:
-    - name: Hui Li
-      affiliation: Research Institute of Forestry Policy and Information, Chinese Academy of Forestry, Beijing 100091, China
-      email: lihui09610@163.com
-      corresponding: true
-      orcid: null
 license:
   code_spdx: null
   documentation: null
@@ -61,4 +49,4 @@ excluded_assets:
   - model weights and third-party checkpoints
   - raw external datasets
   - per-image internal predictions
-  - credentials and login-only identifiers
+  - credentials and personal contact information

@@ -6,7 +6,9 @@ Only the current `main` branch is maintained. Include the affected commit when r
 
 ## Reporting a vulnerability
 
-Do not open a public issue for credentials, private filenames, path traversal, unsafe archive handling, or confidential data exposure. Email `litaishan@caf.ac.cn` with a minimal description, affected commit, reproduction steps, and impact. Do not include restricted data unless requested through an approved channel.
+Do not post vulnerability details, credentials, private filenames, or restricted data in public issues or pull requests.
+
+If you do not already have an approved private reporting channel, use [GitHub Issues](https://github.com/707728642li/PruScope/issues) only to request one. A message such as “Please provide a private reporting channel” is sufficient. Wait for a private channel before sharing the affected commit, reproduction steps, and impact.
 
 ## Research-use boundary
 

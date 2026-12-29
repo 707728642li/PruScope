@@ -6,6 +6,6 @@ Participants should communicate respectfully, critique evidence rather than peop
 
 ## Scope and enforcement
 
-This standard applies to repository issues, pull requests, discussions, and project-related communication. Report conduct concerns privately to `litaishan@caf.ac.cn`. Maintainers may remove content, restrict participation, or escalate serious matters to the relevant institution.
+This standard applies to repository issues, pull requests, discussions, and project-related communication. Use GitHub's reporting controls for abusive content. Do not post personal details or confidential reports in public threads. Maintainers may remove content, restrict participation, or escalate serious matters to the relevant institution.
 
 Good-faith scientific disagreement, requests for reproducibility evidence, and careful reporting of limitations are encouraged.

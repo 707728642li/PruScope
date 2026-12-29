@@ -19,7 +19,6 @@ REQUIRED = (
     "CODE_OF_CONDUCT.md",
     "SECURITY.md",
     "SUPPORT.md",
-    "AUTHORS.md",
     "MODEL_CARD.md",
     "DATA_CARD.md",
     "RELEASE_READINESS.md",
@@ -72,17 +71,13 @@ TEXT_SUFFIXES = {
     ".gitignore",
 }
 TEXT_FILENAMES = {"LICENSE", "CITATION.cff", ".gitattributes", ".gitignore"}
-TEXT_EXEMPTIONS = {
-    "docs/INSTALLATION.md",  # explanatory placeholders such as dataset path error
-}
-LOGIN_LOCAL_PART = "litaishan" + "910706"
-LOGIN_DOMAIN = "gmail" + ".com"
 PATTERNS = {
-    "login-only email": re.compile(
-        re.escape(LOGIN_LOCAL_PART) + r"\s*@\s*" + re.escape(LOGIN_DOMAIN), re.I
+    "email address": re.compile(
+        r"(?<![\w.%+-])[\w.%+-]+[ \t]*@[ \t]*(?:[\w-]+\.)+[a-z]{2,}\b", re.I
     ),
+    "ORCID identifier": re.compile(r"\b(?:\d{4}-){3}\d{3}[\dX]\b", re.I),
     "Windows absolute path": re.compile(r"(?<![A-Za-z0-9])(?:[A-Za-z]:[\\/])"),
-    "internal server path": re.compile(r"/(?:data|home)/codexli(?:/|\\)", re.I),
+    "internal server path": re.compile(r"/(?:data|home)/[\w.-]+(?:/|\\)", re.I),
     "GitHub token": re.compile(r"\b(?:ghp|github_pat)_[A-Za-z0-9_]{20,}\b"),
     "AWS access key": re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
     "private key": re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
@@ -153,7 +148,7 @@ def verify_files(errors: list[str]) -> None:
             errors.append(f"forbidden release directory: {relative}")
         if path.stat().st_size > 50 * 1024 * 1024:
             errors.append(f"file exceeds 50 MiB GitHub review limit: {relative}")
-        if is_text(path) and relative not in TEXT_EXEMPTIONS:
+        if is_text(path):
             try:
                 text = path.read_text(encoding="utf-8")
             except UnicodeDecodeError:

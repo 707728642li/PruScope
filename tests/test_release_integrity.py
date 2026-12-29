@@ -62,6 +62,21 @@ class MetricAuditTests(unittest.TestCase):
 
 
 class MetadataTests(unittest.TestCase):
+    def test_project_only_attribution(self):
+        self.assertFalse((ROOT / "AUTHORS.md").exists())
+        metadata = (ROOT / "release/project_metadata.yml").read_text(encoding="utf-8")
+        citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        self.assertNotRegex(metadata, r"(?im)^\s*(?:maintainers|authors|contacts?)\s*:")
+        self.assertNotRegex(
+            metadata + "\n" + citation,
+            r"(?im)^[ \t-]*(?:given-names|family-names|affiliation|email|orcid|corresponding|preferred-citation)\s*:",
+        )
+        # Keep the software citation usable without a list of individuals.
+        self.assertEqual(
+            re.findall(r"(?m)^authors:\n((?:[ \t]+[^\n]+\n?)+)", citation),
+            ["  - name: PruScope\n"],
+        )
+
     def test_public_repository_description(self):
         # Catch old visibility labels in prose as well as machine-readable status fields.
         outdated = re.compile(

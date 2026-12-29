@@ -1,9 +1,8 @@
 # Owner action checklist
 
-The following items require an author/rightsholder decision and cannot be completed by repository automation.
+These distribution decisions require explicit approval and cannot be completed by repository automation.
 
-- [ ] Confirm the final manuscript author list, order, affiliations, ORCIDs, and corresponding author.
-- [ ] Confirm CRediT contributions, funding, acknowledgments, and competing-interest language.
+- [ ] Confirm funding, acknowledgments, and competing-interest disclosures in the submission materials.
 - [ ] Identify the code/documentation copyright holder and approve an SPDX license.
 - [ ] Approve a model-weight distribution route and verify base-model license compatibility.
 - [ ] Approve internal image/annotation access terms and institutional privacy review.

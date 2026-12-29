@@ -21,7 +21,7 @@
 
 ## Package limitations
 
-The source code and aggregate results are public. Manuscript files and publication figures are maintained separately. End-to-end inference requires weights and images that are not distributed here. Direct requests for restricted materials to the corresponding author. Do not post them in public issues.
+The source code and aggregate results are public. Manuscript files and publication figures are maintained separately. End-to-end inference requires weights and images that are not distributed here. Access to restricted materials requires approval. Do not post them in public issues.
 
 ## Reporting issues
 

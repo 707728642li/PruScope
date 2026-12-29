@@ -1,8 +1,7 @@
 # Support
 
-Use GitHub Issues for reproducible code, documentation, configuration, and aggregate-result questions that do not disclose restricted data.
+Use [GitHub Issues](https://github.com/707728642li/PruScope/issues) for questions about code, documentation, configuration, and aggregate results.
 
-- Repository support and security coordination: Taishan Li, `litaishan@caf.ac.cn`
-- Manuscript correspondence: Hui Li, `lihui09610@163.com`
+Do not post personal contact details, restricted data, or vulnerability details. See the [security policy](SECURITY.md) for confidential reports.
 
 When reporting a problem, include the commit, operating system, Python/PyTorch/Ultralytics versions, command, smallest safe input description, expected behavior, and complete error text with personal paths and credentials removed.

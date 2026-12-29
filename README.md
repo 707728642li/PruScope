@@ -96,6 +96,6 @@ External plum data and CitDet remain available from their original sources and u
 
 ## Citation, support, and license
 
-Citation metadata are in [CITATION.cff](CITATION.cff). Questions may be filed through GitHub Issues or sent to the public work contacts in [SUPPORT.md](SUPPORT.md).
+Cite the software using [CITATION.cff](CITATION.cff) and include the commit you used. For questions, see [Support](SUPPORT.md) or open a [GitHub issue](https://github.com/707728642li/PruScope/issues).
 
 All rights reserved. Public access does not grant a reuse license. See [LICENSE](LICENSE) and [distribution status](RELEASE_READINESS.md).
